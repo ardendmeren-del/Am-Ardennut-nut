@@ -1,6 +1,6 @@
 // my name is ardennut but you can call me arden, I have autism, I may actually low when triggered at specific conditions and things but I think am high functioning 
  I use any pronouns due to me being gender-anonymous, I am an artist and maybe an animator but I think I want to be a music producer(composer) singer, writer, 
-coder(or programmer), game dev,3d modeler, graphic designer etc, I think am chronically online and maybe brainworned, my music taste is predominantly edm but it's random 
+coder(or programmer), game dev,3d modeler, graphic designer etc, I think am chronically online and maybe "brainworned", my music taste is predominantly edm but it's random 
  furry music records i like it or ok, I don't chat in chatrooms/chat apps that. much, if I chat I would be a dry texter, I like being hyper masculine, 
  I have a real keyboard and mouse which I rarely use(due to me being used to touch screen) but when I type in my real keyboard,I don't the space button due to it not being working because I don't use it 
  that much 
@@ -38,4 +38,18 @@ if your trans. I have trans views of a transmed and a Truscum, I believe you mus
 anti transmed(i think) but for some reason I became frustrated(or angry) whatever I look at twitter trans tweets about
 trans men being "targeted" by misogyny(which they actually only do when theyre not passing) some transmisogyny tweets etc. and 
 then I discovered transmeds and truscum and I became obsessed with it and then almost put most aspects of it to me now 
+the reason I don't consider myself a transmed or a truscum it's because I believe you can diy only if your in 
+places where hrt is difficult and trans kids should get diy hrt if they have actual dysphoria
+
+you should transition! 
+
+if your a non-transitioning trans person who found this and read this. 
+
+your a cis person larping as a trans person and you can unfollow on every internet platform 
+unless:
+- if your here before I got a trans views of a transmed and a truscum
+- if your my person of interest
+- if you have some exact interest as me
+
+because I think I like my moots, oomfs, followers, subscribers, etc 
 
