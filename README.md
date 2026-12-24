@@ -53,3 +53,6 @@ unless:
 
 because I think I like my moots, oomfs, followers, subscribers, etc 
 
+my favorite random character and a random music furry from random furry music records is a random piñata fox, they
+got me into some random subgenre that involves some random fast drums and bpms
+
