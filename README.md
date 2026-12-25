@@ -1,6 +1,6 @@
 // my name is ardennut but you can call me arden, I have autism, I may actually low when triggered at specific conditions and things but I think am high functioning 
  I use any pronouns due to me being gender-anonymous, I am an artist, youtuber, streamer maybe an animator but I think I want to be a music producer(composer) singer, writer, 
-coder(or programmer), game dev,3d modeler, graphic designer etc, I think am chronically online and maybe "brainworned", my music taste is predominantly edm but it's random 
+coder(or programmer), game dev,3d modeler, graphic designer etc, I think am chronically online and maybe "brainworned", my music taste is predominantly edm but my favorite is random 
  furry music records i like it or ok, I don't chat in chatrooms/chat apps that. much, if I chat I would be a dry texter, I like being hyper masculine, 
  I have a real keyboard and mouse which I rarely use(due to me being used to touch screen) but when I type in my real keyboard,I don't the space button due to it not being working because I don't use it 
  that much 
